@@ -1,0 +1,10 @@
+html {
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: white;
+}
