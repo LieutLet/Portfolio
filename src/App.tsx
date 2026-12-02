@@ -1,7 +1,7 @@
 import Nav from "./Components/Nav.tsx";
 
 import headShot from "../public/Headshot.jpg";
-import Github from "../imports/Github.png";
+import Github from "../imports/GitHub.png";
 import Handshake from "../imports/Handshake.png";
 import MiHubTicketPage from "../imports/MiHubTicketsPage.png";
 import MiHubEditPage from "../imports/MiHubedit.png";
