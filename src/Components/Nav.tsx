@@ -3,7 +3,7 @@ import placeHolder from "../../public/favicon.svg";
 const Nav = () => {
   return (
     <div className="flex flex-row sm:grid grid-rows-1 grid-col-2 py-6 mx-4 items-center text-xl md:text-2xl font-bold drop-shadow-[0px_4px_4px_rgba(0,0,0,0.25)]">
-      <div className="flex row-1 md:mr-8 items-center ">
+      <div className="hidden sm:flex row-1 md:mr-8 items-center ">
         <a href="#home">
           <img
             src={placeHolder}
