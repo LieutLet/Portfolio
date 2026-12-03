@@ -17,6 +17,10 @@ function App() {
     { url: MiHubEditPage, alt: "MiHub edit ticket popup menu" },
   ];
 
+  const PQ_IMGS = [
+    { url: PQDiagram, alt: "Diagram for a Priority-Based CPU Scheduler" },
+  ];
+
   const GH_URL: string = "https://github.com/LieutLet";
   const HANDSHAKE_URL: string =
     "https://app.joinhandshake.com/profiles/alextstockford";
@@ -25,6 +29,7 @@ function App() {
   const MIHUB_GH: string =
     "https://github.com/brendtaylor/CapstoneMillerProject";
 
+  const PQ_GH: string = "https://github.com/LieutLet/priorityCPUScheduler";
   return (
     <>
       <header className="fixed top-0 z-3 w-[100%]">
@@ -171,30 +176,28 @@ function App() {
             <ProjectCard
               picture={Object.values(MIHUBIMGS)[0]}
               title="Quality Ticket System for Miller Industries"
-              description="Served as Product Owner for a RESTful API and relational database
-        supporting a quality ticket workflow, built with Node.js and Microsoft
-        SQL Server."
+              description={
+                <p>
+                  Served as Product Owner for a RESTful API and relational
+                  database supporting a quality ticket workflow, built with
+                  Node.js and Microsoft SQL Server.
+                </p>
+              }
               GithubLink={MIHUB_GH}
             />
 
             <ProjectCard
-              picture={PQDiagram}
+              picture={Object.values(PQ_IMGS)[0]}
               title="CPU Scheduler"
               description={
                 <p>
                   Implemented a priority-based CPU scheduler demonstration.
-                  <br />
-                  Written in C++.
-                  <br />
-                  Utilized CMake inorder to run the code in a linux environment.
-                  <br />
-                  Github for sharing code.
-                  <br />
-                  Git for version control.
-                  <br />
-                  Visual Studio for my IDE.
+                  Written in C++. Utilized CMake in order to run the code in a
+                  linux environment. Github for sharing code. Git for version
+                  control. Visual Studio for my IDE.
                 </p>
               }
+              GithubLink={PQ_GH}
             />
           </div>
         </section>
