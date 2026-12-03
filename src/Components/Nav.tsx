@@ -1,4 +1,4 @@
-import placeHolder from "../../public/favicon.svg";
+import LettuceDogo from "../../imports/LettuceDogo.png";
 
 const Nav = () => {
   return (
@@ -6,8 +6,8 @@ const Nav = () => {
       <div className="hidden sm:flex row-1 md:mr-8 items-center ">
         <a href="#home">
           <img
-            src={placeHolder}
-            className="cursor-pointer hover:scale-110 duration-200 ease-in-out"
+            src={LettuceDogo}
+            className="cursor-pointer rounded-lg h-15 hover:scale-110 duration-200 ease-in-out"
           />
         </a>
         <a href="#home">
