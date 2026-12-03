@@ -6,6 +6,7 @@ import Handshake from "../imports/Handshake.png";
 import MiHubTicketPage from "../imports/MiHubTicketsPage.png";
 import MiHubEditPage from "../imports/MiHubedit.png";
 import PQDiagram from "../imports/PriorityQueueDiagram.png";
+import SZ_SS from "../imports/SZScrnSht.png";
 import LinkedIn from "../imports/LinkedIn.png";
 import "./App.css";
 import LangGrid from "./Components/LangGrid.tsx";
@@ -21,6 +22,10 @@ function App() {
     { url: PQDiagram, alt: "Diagram for a Priority-Based CPU Scheduler" },
   ];
 
+  const SZ_IMGS = [
+    { url: SZ_SS, alt: "Screenshot of the Study-Zone Browser Extension" },
+  ];
+
   const GH_URL: string = "https://github.com/LieutLet";
   const HANDSHAKE_URL: string =
     "https://app.joinhandshake.com/profiles/alextstockford";
@@ -30,6 +35,7 @@ function App() {
     "https://github.com/brendtaylor/CapstoneMillerProject";
 
   const PQ_GH: string = "https://github.com/LieutLet/priorityCPUScheduler";
+  const SZ_GH: string = "https://github.com/LieutLet/Study-Zone";
   return (
     <>
       <header className="fixed top-0 z-3 w-[100%]">
@@ -198,6 +204,20 @@ function App() {
                 </p>
               }
               GithubLink={PQ_GH}
+            />
+
+            <ProjectCard
+              picture={Object.values(SZ_IMGS)[0]}
+              title="Study-Zone"
+              description={
+                <p>
+                  An extension that helps you focus. The extension lets users
+                  add allowed websites to a black list. When the extension is
+                  enabled, unlisted websites remain accessible. Built with:
+                  HTML, CSS, Typescript, React, and Tailwindcss
+                </p>
+              }
+              GithubLink={SZ_GH}
             />
           </div>
         </section>
