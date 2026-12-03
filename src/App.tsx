@@ -5,6 +5,7 @@ import Github from "../imports/GitHub.png";
 import Handshake from "../imports/Handshake.png";
 import MiHubTicketPage from "../imports/MiHubTicketsPage.png";
 import MiHubEditPage from "../imports/MiHubedit.png";
+import PQDiagram from "../imports/PriorityQueueDiagram.png";
 import LinkedIn from "../imports/LinkedIn.png";
 import "./App.css";
 import LangGrid from "./Components/LangGrid.tsx";
@@ -174,6 +175,26 @@ function App() {
         supporting a quality ticket workflow, built with Node.js and Microsoft
         SQL Server."
               GithubLink={MIHUB_GH}
+            />
+
+            <ProjectCard
+              picture={PQDiagram}
+              title="CPU Scheduler"
+              description={
+                <p>
+                  Implemented a priority-based CPU scheduler demonstration.
+                  <br />
+                  Written in C++.
+                  <br />
+                  Utilized CMake inorder to run the code in a linux environment.
+                  <br />
+                  Github for sharing code.
+                  <br />
+                  Git for version control.
+                  <br />
+                  Visual Studio for my IDE.
+                </p>
+              }
             />
           </div>
         </section>

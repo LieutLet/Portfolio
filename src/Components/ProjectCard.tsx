@@ -5,7 +5,7 @@ interface Props {
   picture: any;
   GithubLink?: string;
   title: string;
-  description: string;
+  description: any;
 }
 
 const ProjectCard = ({
